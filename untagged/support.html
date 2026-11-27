@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Untagged — Support</title>
+<style>
+  :root{--ink:#1d2421;--muted:#5f6b66;--paper:#f5f1e8;--card:#fffdf8;--line:#ddd5c7;--coral:#d9583c;--pine:#173f38;--green:#2f6b4f}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 24px 70px}
+  .kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+  h1{font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 10px}
+  .lede{color:var(--muted);margin:0 0 28px}
+  h2{font-size:18px;margin:28px 0 8px}
+  p,li{margin:0 0 10px}
+  a{color:var(--pine);text-underline-offset:3px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 14px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+  .pill{display:inline-block;border-radius:99px;padding:3px 9px;font-size:11px;font-weight:700;background:#dcefe4;color:#245b40;margin-bottom:18px}
+  footer{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Untagged · Support</p>
+  <h1>Support</h1>
+  <p class="lede">Untagged removes location, dates, camera, and IPTC metadata from a copy of a photo and verifies the result. The original is never changed.</p>
+  <span class="pill">On-device · no account · no analytics</span>
+
+  <div class="card">
+    <h2>Clean a photo</h2>
+    <ol>
+      <li>Open the Library and choose a photo.</li>
+      <li>Review the fields in the inspector.</li>
+      <li>Pick <strong>Share-safe</strong> and tap <strong>Clean</strong>.</li>
+      <li>When the status is <strong>Verified</strong>, tap <strong>Save verified copy</strong>.</li>
+    </ol>
+    <p>The cleaned copy is added to Photos. The original stays unchanged.</p>
+  </div>
+
+  <div class="card">
+    <h2>What “Verified” means</h2>
+    <p>Untagged re-reads the written file and checks that every selected field is absent and every non-selected supported field is preserved. A residual, unsupported, unverified, or failed result is shown as such and is never saved.</p>
+  </div>
+
+  <div class="card">
+    <h2>Limits you should know</h2>
+    <ul>
+      <li><strong>XMP</strong> is removed only when ImageIO exposes it. Untagged does not claim XMP support otherwise.</li>
+      <li><strong>Dedicated album</strong> is not created: Photos album creation needs read/write access, and Untagged saves with add-only access.</li>
+      <li><strong>Multi-image, video, and Live Photo</strong> cleaning are out of scope in this version.</li>
+      <li><strong>DNG/ProRAW</strong> are read-only in this version.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Refunds</h2>
+    <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Open an issue at <a href="https://github.com/TahhanCoding/MyApps-Pages/issues">github.com/AhmedAlTahhan/Untagged/issues</a>.</p>
+    <p>Include the iOS version, the photo type (JPEG/PNG/TIFF/HEIC), and the exact status shown. Never attach a private photo; use a synthetic sample if possible.</p>
+  </div>
+
+  <p><a href="privacy.html">Privacy policy</a> · <a href="../index.html">All apps</a></p>
+  <footer>Untagged · Support · Last updated 26 November 2026</footer>
+</div>
+</body>
+</html>
