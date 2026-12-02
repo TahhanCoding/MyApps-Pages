@@ -1,0 +1,221 @@
+[
+  {
+    "slug": "app-review-rescue",
+    "url": "https://tahhancoding.gumroad.com/l/wbqijl",
+    "name": "App Store Rejection Rescue",
+    "price": 149,
+    "kind": "Service + files",
+    "tagline": "A 48-hour, human 8-gate audit of your build and App Store Connect record, with a GO / NO-GO verdict.",
+    "bullets": [
+      "Gate-by-gate PASS / FAIL / UNVERIFIED with the evidence for each one",
+      "Blockers ranked by probability of rejection, each with the smallest fix",
+      "\"What I'd reject you for first\" in one sentence",
+      "20-minute recorded walkthrough on your build",
+      "Draft App Review notes you can paste",
+      "One follow-up round",
+      "Includes the 8-Gate Checklist and the start-here intake"
+    ],
+    "for": "Indie iOS developers stuck in a rejection loop, or shipping a first app with a subscription, an account, or user-generated content.",
+    "not": "Not Apple, no insider knowledge, no guarantee of approval.",
+    "faq": [
+      [
+        "Do I need to share my code?",
+        "No. A TestFlight build plus screenshots of your App Store Connect record is enough."
+      ],
+      [
+        "How fast is 48 hours?",
+        "The clock starts when I have your build and your answers, not when you pay."
+      ],
+      [
+        "What if my rejection isn't in the eight gates?",
+        "Nearly every rejection routes back to one of them. If yours genuinely doesn't, tell me before buying and I'll say so."
+      ]
+    ]
+  },
+  {
+    "slug": "eight-gates",
+    "url": "https://tahhancoding.gumroad.com/l/eight-gates",
+    "name": "8-Gate Pre-Submission Checklist",
+    "price": 29,
+    "kind": "Digital download",
+    "tagline": "The eight gates App Review actually walks, as a printable checklist with an evidence column \u2014 run it against the build you are about to submit.",
+    "bullets": [
+      "All eight gates, every check, PASS / FAIL / UNVERIFIED / N/A.",
+      "An evidence column for each row \u2014 build number, ASC field, Info.plist key, screenshot.",
+      "A GO / NO-GO verdict block.",
+      "The six causes reviewers reject first, in order."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "review-notes",
+    "url": "https://tahhancoding.gumroad.com/l/review-notes",
+    "name": "App Review Notes Pack \u2014 8 App Types",
+    "price": 29,
+    "kind": "Digital download",
+    "tagline": "Paste-ready App Review notes for eight app types, plus the demo-account rules and the reply templates that get a rejection unstuck.",
+    "bullets": [
+      "A fill-in-the-blanks master template for Review Notes.",
+      "Eight paste-ready variants: subscription app, user-generated content, health and fitness, fintech, B2B/SaaS client, game, photo and video editor, marketplace.",
+      "Demo-account rules that survive review: works off your network, no SMS, no inbox-only link, no IP allowlist, nothing that expires mid-review.",
+      "Three rejection-reply templates \u2014 2.1 completeness, 5.1.1 data collection, 3.1.1 in-app purchase \u2014 written to go straight into the reply box.",
+      "A 10-item pre-submit notes checklist."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "privacy-kit",
+    "url": "https://tahhancoding.gumroad.com/l/privacy-kit",
+    "name": "Privacy Label & Manifest Kit",
+    "price": 39,
+    "kind": "Digital download",
+    "tagline": "Stop the silent rejection where your App Privacy label disagrees with what the binary actually sends \u2014 SDK mapping table, plist strings, manifest checklist.",
+    "bullets": [
+      "A mapping table across ten SDK categories: what it typically collects, which App Privacy category it lands in, what to declare, and the mistake people make.",
+      "The five data types that cause most mismatches: identifiers, usage data, diagnostics, contacts, location.",
+      "A Info.plist usage-description library \u2014 ten strings written specifically, not \"we need this to work\".",
+      "Privacy manifest and required-reason API checklist, including transitive dependencies.",
+      "A 12-item audit you can run before submitting, and what to do when the label is already wrong on a live version."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "paywall-kit",
+    "url": "https://tahhancoding.gumroad.com/l/paywall-kit",
+    "name": "StoreKit & Paywall Compliance Kit",
+    "price": 49,
+    "kind": "Digital download",
+    "tagline": "The six paywall rejections that actually happen, compliant copy that still converts, working StoreKit 2 snippets, and a sandbox test script.",
+    "bullets": [
+      "The six paywall rejections that actually happen, each with what the reviewer sees and what to change: price or period not matching StoreKit, missing Restore, buried billed amount, unclear trial end, dead Terms/Privacy links, products not in the same submission.",
+      "Eight paywall headline / subhead / CTA sets that state the billed amount prominently and still read like a product, not a legal notice.",
+      "A required-elements checklist for the paywall itself.",
+      "Working Swift 5 / StoreKit 2 snippets: load products, purchase with verification, restore, and a price-display helper that formats StoreKit's own price and period.",
+      "A 12-step sandbox test script, including reinstall and entitlement checks.",
+      "A 3.1.1 rejection-reply template."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "agent-skills",
+    "url": "https://tahhancoding.gumroad.com/l/agent-skills",
+    "name": "iOS Agent Skills Pack",
+    "price": 59,
+    "kind": "Digital download",
+    "tagline": "Four markdown skills that turn Claude Code or Cursor into an iOS release engineer: review gate, verification, release notes, listing check.",
+    "bullets": [
+      "app-review-gate \u2014 the eight gates, GO / NO-GO, evidence per gate, PASS / FAIL / UNVERIFIED. Refuses to call something a pass it could not inspect.",
+      "ios-verification \u2014 what counts as evidence: run.json, an inspected screenshot, a green flow. A build that compiles is not a pass.",
+      "release-notes \u2014 App Store \"What's New\" and the review notes, in the same voice, without the marketing fog.",
+      "store-listing \u2014 metadata against the build: advertised features that don't exist, screenshots from the wrong device class, dead support URLs.",
+      "A CLAUDE.md / AGENTS.md starter block that wires the skills in."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "launch-os",
+    "url": "https://tahhancoding.gumroad.com/l/launch-os",
+    "name": "App Store Launch OS \u2014 Complete Bundle",
+    "price": 149,
+    "kind": "Digital download",
+    "tagline": "All five kits in one download: the 8-gate checklist, review notes, privacy label, paywall compliance, and the agent skills pack.",
+    "bullets": [
+      "8-Gate Pre-Submission Checklist \u2014 the full pass, with evidence column.",
+      "App Review Notes Pack \u2014 eight app types, paste-ready, plus reply templates.",
+      "Privacy Label & Manifest Kit \u2014 SDK mapping, plist strings, manifest audit.",
+      "StoreKit & Paywall Compliance Kit \u2014 the six rejections, compliant copy, working snippets.",
+      "iOS Agent Skills Pack \u2014 four agent skills plus the CLAUDE.md block."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  }
+]

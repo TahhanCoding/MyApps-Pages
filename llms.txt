@@ -1,0 +1,21 @@
+# TahhanCoding — iOS App Store tooling
+
+> Checklists, kits and a 48-hour App Review audit for iOS developers. Not affiliated with Apple. No approval is guaranteed.
+
+## Products
+- [App Store Rejection Rescue](https://tahhancoding.github.io/MyApps-Pages/products/app-review-rescue/) — $149: A 48-hour, human 8-gate audit of your build and App Store Connect record, with a GO / NO-GO verdict. Buy: https://tahhancoding.gumroad.com/l/wbqijl
+- [8-Gate Pre-Submission Checklist](https://tahhancoding.github.io/MyApps-Pages/products/eight-gates/) — $29: The eight gates App Review actually walks, as a printable checklist with an evidence column — run it against the build you are about to submit. Buy: https://tahhancoding.gumroad.com/l/eight-gates
+- [App Review Notes Pack — 8 App Types](https://tahhancoding.github.io/MyApps-Pages/products/review-notes/) — $29: Paste-ready App Review notes for eight app types, plus the demo-account rules and the reply templates that get a rejection unstuck. Buy: https://tahhancoding.gumroad.com/l/review-notes
+- [Privacy Label & Manifest Kit](https://tahhancoding.github.io/MyApps-Pages/products/privacy-kit/) — $39: Stop the silent rejection where your App Privacy label disagrees with what the binary actually sends — SDK mapping table, plist strings, manifest checklist. Buy: https://tahhancoding.gumroad.com/l/privacy-kit
+- [StoreKit & Paywall Compliance Kit](https://tahhancoding.github.io/MyApps-Pages/products/paywall-kit/) — $49: The six paywall rejections that actually happen, compliant copy that still converts, working StoreKit 2 snippets, and a sandbox test script. Buy: https://tahhancoding.gumroad.com/l/paywall-kit
+- [iOS Agent Skills Pack](https://tahhancoding.github.io/MyApps-Pages/products/agent-skills/) — $59: Four markdown skills that turn Claude Code or Cursor into an iOS release engineer: review gate, verification, release notes, listing check. Buy: https://tahhancoding.gumroad.com/l/agent-skills
+- [App Store Launch OS — Complete Bundle](https://tahhancoding.github.io/MyApps-Pages/products/launch-os/) — $149: All five kits in one download: the 8-gate checklist, review notes, privacy label, paywall compliance, and the agent skills pack. Buy: https://tahhancoding.gumroad.com/l/launch-os
+
+## Machine-readable
+- Catalog: https://tahhancoding.github.io/MyApps-Pages/products/catalog.json
+- Sitemap: https://tahhancoding.github.io/MyApps-Pages/sitemap.xml
+
+## Notes
+- Prices in USD, one-time, delivered by Gumroad.
+- The audit is a human service; the kits are PDF/zip downloads.
+- Guideline references are Apple's published App Review Guidelines.
