@@ -57,3 +57,27 @@ Includes: 8-Gate Pre-Submission Checklist — the full pass, with evidence colum
 
 Buy: https://tahhancoding.gumroad.com/l/launch-os
 Details: https://tahhancoding.github.io/MyApps-Pages/products/launch-os/
+
+## Agent Workflow Kit — $39
+A repo-ready contract and four workflows that make an AI coding agent behave like a junior engineer: reproduce, plan, implement, review.
+
+Includes: AGENTS.md — the working agreement: what it may do, what it must ask, what it must never claim.; workflows/ — triage, plan, implement, review. One file per phase.; prompts/ten-prompts.md — ten prompts that produce decisions, not essays.; scripts/review-loop.sh — runs lint, types, tests, prints GATE: PASS or FAIL.; A 3-page guide with install steps and the six failure modes it stops.
+
+Buy: https://tahhancoding.gumroad.com/l/agent-workflow
+Details: https://tahhancoding.github.io/MyApps-Pages/products/agent-workflow/
+
+## Freelancer Finance Tracker — $49
+Invoice log, expense log, tax reserve and a rate calculator with real formulas — invoiced is not paid, and this sheet keeps the difference visible.
+
+Includes: Invoices — status, due date, days overdue calculated for you.; Expenses — vendor, category, deductible Y/N, ready for an accountant.; Dashboard — invoiced, collected, outstanding, overdue, tax reserve, available after tax.; Rate calculator — target income, billable hours, weeks off → required hourly rate.; Works in Excel, Google Sheets, Numbers, LibreOffice. No macros, no account.
+
+Buy: https://tahhancoding.gumroad.com/l/finance-tracker
+Details: https://tahhancoding.github.io/MyApps-Pages/products/finance-tracker/
+
+## Digital Product Launch Checklist — $0
+What 146,271 Gumroad products say about pricing, categories and first sales — a checklist you can run in an afternoon. Pay what you want.
+
+Includes: Where the money is — Software Development is 32% of tracked revenue ($65.8M, avg $39.95).; Price by band — $30–49.99 has the highest volume at a solid price.; Before you build — four checks, including "confirm it already sells".; Launch week — why PWYW outsells fixed price by ~8%, why three products beat one.; First ten sales without ads — where to post and what to post, in order.
+
+Buy: https://tahhancoding.gumroad.com/l/launch-checklist
+Details: https://tahhancoding.github.io/MyApps-Pages/products/launch-checklist/

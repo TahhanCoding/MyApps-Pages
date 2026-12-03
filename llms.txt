@@ -10,6 +10,9 @@
 - [StoreKit & Paywall Compliance Kit](https://tahhancoding.github.io/MyApps-Pages/products/paywall-kit/) — $49: The six paywall rejections that actually happen, compliant copy that still converts, working StoreKit 2 snippets, and a sandbox test script. Buy: https://tahhancoding.gumroad.com/l/paywall-kit
 - [iOS Agent Skills Pack](https://tahhancoding.github.io/MyApps-Pages/products/agent-skills/) — $59: Four markdown skills that turn Claude Code or Cursor into an iOS release engineer: review gate, verification, release notes, listing check. Buy: https://tahhancoding.gumroad.com/l/agent-skills
 - [App Store Launch OS — Complete Bundle](https://tahhancoding.github.io/MyApps-Pages/products/launch-os/) — $149: All five kits in one download: the 8-gate checklist, review notes, privacy label, paywall compliance, and the agent skills pack. Buy: https://tahhancoding.gumroad.com/l/launch-os
+- [Agent Workflow Kit](https://tahhancoding.github.io/MyApps-Pages/products/agent-workflow/) — $39: A repo-ready contract and four workflows that make an AI coding agent behave like a junior engineer: reproduce, plan, implement, review. Buy: https://tahhancoding.gumroad.com/l/agent-workflow
+- [Freelancer Finance Tracker](https://tahhancoding.github.io/MyApps-Pages/products/finance-tracker/) — $49: Invoice log, expense log, tax reserve and a rate calculator with real formulas — invoiced is not paid, and this sheet keeps the difference visible. Buy: https://tahhancoding.gumroad.com/l/finance-tracker
+- [Digital Product Launch Checklist](https://tahhancoding.github.io/MyApps-Pages/products/launch-checklist/) — $0: What 146,271 Gumroad products say about pricing, categories and first sales — a checklist you can run in an afternoon. Pay what you want. Buy: https://tahhancoding.gumroad.com/l/launch-checklist
 
 ## Machine-readable
 - Catalog: https://tahhancoding.github.io/MyApps-Pages/products/catalog.json
