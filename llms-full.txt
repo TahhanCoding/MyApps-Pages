@@ -81,3 +81,19 @@ Includes: Where the money is — Software Development is 32% of tracked revenue 
 
 Buy: https://tahhancoding.gumroad.com/l/launch-checklist
 Details: https://tahhancoding.github.io/MyApps-Pages/products/launch-checklist/
+
+## Agent Eval Harness — $49
+Turn “the prompt felt fine” into a pass rate and a failing case id: one Python file, deterministic graders, and a regression gate CI can read.
+
+Includes: evalkit.py — one file, Python 3.9+, standard library only. No accounts, no API keys, no framework.; cases.example.jsonl — the format: one case per line, input plus expectations.; README.md — install, graders, the regression gate, and the limits stated plainly.; .github/workflows/eval.yml — CI that fails the build on a regression and uploads the report.
+
+Buy: https://tahhancoding.gumroad.com/l/agent-eval
+Details: https://tahhancoding.github.io/MyApps-Pages/products/agent-eval/
+
+## Decision Board — $49
+A multi-role AI board that argues before it recommends: eight seats, three strict phases, dissent on the record, and a review gate that closes at zero findings.
+
+Includes: A multi-role AI board that argues before it recommends: eight seats, three strict phases, dissent on the record, and a review gate that closes at zero findings.
+
+Buy: https://tahhancoding.gumroad.com/l/decision-board
+Details: https://tahhancoding.github.io/MyApps-Pages/products/decision-board/

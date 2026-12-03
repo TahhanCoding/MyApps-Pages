@@ -13,6 +13,8 @@
 - [Agent Workflow Kit](https://tahhancoding.github.io/MyApps-Pages/products/agent-workflow/) — $39: A repo-ready contract and four workflows that make an AI coding agent behave like a junior engineer: reproduce, plan, implement, review. Buy: https://tahhancoding.gumroad.com/l/agent-workflow
 - [Freelancer Finance Tracker](https://tahhancoding.github.io/MyApps-Pages/products/finance-tracker/) — $49: Invoice log, expense log, tax reserve and a rate calculator with real formulas — invoiced is not paid, and this sheet keeps the difference visible. Buy: https://tahhancoding.gumroad.com/l/finance-tracker
 - [Digital Product Launch Checklist](https://tahhancoding.github.io/MyApps-Pages/products/launch-checklist/) — $0: What 146,271 Gumroad products say about pricing, categories and first sales — a checklist you can run in an afternoon. Pay what you want. Buy: https://tahhancoding.gumroad.com/l/launch-checklist
+- [Agent Eval Harness](https://tahhancoding.github.io/MyApps-Pages/products/agent-eval/) — $49: Turn “the prompt felt fine” into a pass rate and a failing case id: one Python file, deterministic graders, and a regression gate CI can read. Buy: https://tahhancoding.gumroad.com/l/agent-eval
+- [Decision Board](https://tahhancoding.github.io/MyApps-Pages/products/decision-board/) — $49: A multi-role AI board that argues before it recommends: eight seats, three strict phases, dissent on the record, and a review gate that closes at zero findings. Buy: https://tahhancoding.gumroad.com/l/decision-board
 
 ## Machine-readable
 - Catalog: https://tahhancoding.github.io/MyApps-Pages/products/catalog.json

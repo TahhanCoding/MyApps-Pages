@@ -310,5 +310,62 @@
         "Ask. If it didn't surface anything you'd have missed, I refund."
       ]
     ]
+  },
+  {
+    "slug": "agent-eval",
+    "url": "https://tahhancoding.gumroad.com/l/agent-eval",
+    "name": "Agent Eval Harness",
+    "price": 49,
+    "kind": "Digital download",
+    "tagline": "Turn \u201cthe prompt felt fine\u201d into a pass rate and a failing case id: one Python file, deterministic graders, and a regression gate CI can read.",
+    "bullets": [
+      "evalkit.py \u2014 one file, Python 3.9+, standard library only. No accounts, no API keys, no framework.",
+      "cases.example.jsonl \u2014 the format: one case per line, input plus expectations.",
+      "README.md \u2014 install, graders, the regression gate, and the limits stated plainly.",
+      ".github/workflows/eval.yml \u2014 CI that fails the build on a regression and uploads the report."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
+  },
+  {
+    "slug": "decision-board",
+    "url": "https://tahhancoding.gumroad.com/l/decision-board",
+    "name": "Decision Board",
+    "price": 49,
+    "kind": "Digital download",
+    "tagline": "A multi-role AI board that argues before it recommends: eight seats, three strict phases, dissent on the record, and a review gate that closes at zero findings.",
+    "bullets": [
+      "A multi-role AI board that argues before it recommends: eight seats, three strict phases, dissent on the record, and a review gate that closes at zero findings."
+    ],
+    "for": "iOS developers shipping to the App Store.",
+    "not": "Not Apple documentation. No approval is guaranteed.",
+    "faq": [
+      [
+        "What do I get immediately?",
+        "The PDF (or zip) downloads from Gumroad the moment you pay."
+      ],
+      [
+        "Is this a subscription?",
+        "No. One-time payment, yours to keep."
+      ],
+      [
+        "Refunds?",
+        "Ask. If it didn't surface anything you'd have missed, I refund."
+      ]
+    ]
   }
 ]
